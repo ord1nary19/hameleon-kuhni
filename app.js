@@ -8,7 +8,7 @@
     adminPin: '5656',
   };
 
-  const STORAGE_KEY = 'hameleon_kuhni_cfg_v1';
+  const STORAGE_KEY = 'hameleon_kuhni_bento_v2';
 
   const DEFAULT_CONFIG = {
     phone: '+7 (922) 829-41-43',
@@ -21,43 +21,25 @@
     },
   };
 
-  const HERO_THEMES = {
-    cashmere: {
-      title: 'Угловая кухня «Кашемир + дуб» · 3,4 м',
-      meta: 'МДФ софт-тач, столешница под дуб, подсветка в профиль',
-      price: 'от 132 000 ₽',
-    },
-    sage: {
-      title: 'Кухня «Шалфей и орех» с барной зоной · 3,8 м',
-      meta: 'Матовый МДФ, тёплый орех, латунные ручки, доводчики',
-      price: 'от 148 000 ₽',
-    },
-    graphite: {
-      title: 'Кухня-гостиная «Графит + остров» · 4,8 м',
-      meta: 'Пластик HPL антипальцы, рифлёный орех, кварц и Blum',
-      price: 'от 215 000 ₽',
-    },
-  };
-
   const SHAPE_META = {
-    straight: { label: 'Прямая', mult: 1.0, term: '18–22 дня' },
-    corner: { label: 'Угловая', mult: 1.06, term: '20–25 дней' },
-    u: { label: 'П-образная', mult: 1.12, term: '22–28 дней' },
-    island: { label: 'С островом', mult: 1.18, term: '25–30 дней' },
+    straight: { label: 'Прямая', mult: 1.0, term: 'до 25 дней' },
+    corner: { label: 'Угловая', mult: 1.06, term: 'до 30 дней' },
+    u: { label: 'П-образная', mult: 1.12, term: 'до 30 дней' },
+    island: { label: 'С островом', mult: 1.18, term: 'до 30 дней' },
   };
 
   const MAT_META = {
-    ldsp: { label: 'ЛДСП Egger' },
-    film: { label: 'МДФ в плёнке ПВХ' },
+    ldsp: { label: 'EGGER (Австрия)' },
+    film: { label: 'МДФ в плёнке' },
     agt: { label: 'AGT софт-тач' },
-    hpl: { label: 'Пластик HPL / Fenix' },
-    enamel: { label: 'МДФ в эмали' },
+    hpl: { label: 'Пластик HPL' },
+    enamel: { label: 'МДФ эмаль' },
   };
 
   const HW_META = {
-    firmax: { label: 'FIRMAX (надёжные доводчики)', add: 0 },
+    firmax: { label: 'FIRMAX', add: 0 },
     hettich: { label: 'Hettich (Германия)', add: 14000 },
-    blum: { label: 'BLUM (премиум-класс)', add: 34000 },
+    blum: { label: 'BLUM (премиум)', add: 34000 },
   };
 
   let config = loadConfig();
@@ -89,16 +71,16 @@
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(config));
     } catch {
-      // ignore private browsing quota
+      // ignore storage error
     }
     syncContacts();
     updateCalculator();
   }
 
   function cleanTel(phone) {
-    const digits = String(phone).replace(/\D/g, '');
-    if (!digits) return 'tel:+79228294143';
-    return `tel:+${digits.startsWith('8') ? '7' + digits.slice(1) : digits}`;
+    const d = String(phone).replace(/\D/g, '');
+    if (!d) return 'tel:+79228294143';
+    return `tel:+${d.startsWith('8') ? '7' + d.slice(1) : d}`;
   }
 
   function syncContacts() {
@@ -114,9 +96,6 @@
     if (callBtn) callBtn.href = href;
   }
 
-  /* =========================================================================
-     Scroll Progress & Gentle Reveal
-     ========================================================================= */
   function initScroll() {
     const bar = document.getElementById('scrollProgress');
     let ticking = false;
@@ -132,9 +111,9 @@
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
 
-    const reveals = document.querySelectorAll('.reveal');
+    const els = document.querySelectorAll('.reveal');
     if (!('IntersectionObserver' in window)) {
-      reveals.forEach((el) => el.classList.add('is-visible'));
+      els.forEach((el) => el.classList.add('is-visible'));
       return;
     }
     const obs = new IntersectionObserver(
@@ -145,57 +124,41 @@
           obs.unobserve(e.target);
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }
+      { threshold: 0.1, rootMargin: '0px 0px -28px 0px' }
     );
-    reveals.forEach((el) => obs.observe(el));
+    els.forEach((el) => obs.observe(el));
   }
 
-  /* =========================================================================
-     Signature Chameleon Hero Theme Switcher
-     ========================================================================= */
-  function initChameleonSwitcher() {
-    const wrap = document.getElementById('heroSwatches');
-    if (!wrap) return;
-
-    const titleEl = document.getElementById('heroCaptionTitle');
-    const metaEl = document.getElementById('heroCaptionMeta');
-    const priceEl = document.getElementById('heroCaptionPrice');
-
-    wrap.addEventListener('click', (e) => {
-      const btn = e.target.closest('[data-theme-pick]');
+  function initChameleonDock() {
+    const dock = document.getElementById('chameleonDock');
+    if (!dock) return;
+    dock.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-pick-accent]');
       if (!btn) return;
-      const theme = btn.getAttribute('data-theme-pick');
-      const info = HERO_THEMES[theme];
-      if (!info) return;
-
-      document.body.setAttribute('data-theme', theme);
-      wrap.querySelectorAll('[data-theme-pick]').forEach((b) => {
+      const accent = btn.getAttribute('data-pick-accent');
+      document.body.setAttribute('data-accent', accent);
+      dock.querySelectorAll('[data-pick-accent]').forEach((b) => {
         b.classList.toggle('is-active', b === btn);
       });
-      document.querySelectorAll('[data-stage-img]').forEach((img) => {
-        img.classList.toggle('is-active', img.getAttribute('data-stage-img') === theme);
+      document.querySelectorAll('[data-stage]').forEach((img) => {
+        img.classList.toggle('is-active', img.getAttribute('data-stage') === accent);
       });
-
-      if (titleEl) titleEl.textContent = info.title;
-      if (metaEl) metaEl.textContent = info.meta;
-      if (priceEl) priceEl.textContent = info.price;
     });
   }
 
-  /* =========================================================================
-     Interactive 4-Step Kitchen Price Calculator
-     ========================================================================= */
   function calculateKitchen() {
     const shape = SHAPE_META[state.shape];
     const mat = MAT_META[state.mat];
     const hw = HW_META[state.hw];
     const perM = Number(config.perMeter[state.mat]) || 35000;
-
     const raw = Math.round((state.length * perM * shape.mult + hw.add) / 1000) * 1000;
-    const minP = Math.max(45000, raw - 8000);
-    const maxP = raw + 12000;
-
-    return { minP, maxP, shape, mat, hw };
+    return {
+      minP: Math.max(45000, raw - 8000),
+      maxP: raw + 12000,
+      shape,
+      mat,
+      hw,
+    };
   }
 
   function updateCalculator() {
@@ -207,7 +170,7 @@
     const termDisp = document.getElementById('calcTermDisplay');
     const list = document.getElementById('calcBreakdown');
 
-    if (lenDisp) lenDisp.textContent = `${lenStr} погонных метра`;
+    if (lenDisp) lenDisp.textContent = `${lenStr} п.м.`;
     if (priceDisp) priceDisp.textContent = `${minP.toLocaleString('ru-RU')} – ${maxP.toLocaleString('ru-RU')} ₽`;
     if (termDisp) termDisp.textContent = shape.term;
 
@@ -224,7 +187,7 @@
     }
   }
 
-  function setGroupActive(id, attr, val) {
+  function setActive(id, attr, val) {
     const el = document.getElementById(id);
     if (!el) return;
     el.querySelectorAll(`[${attr}]`).forEach((b) => {
@@ -237,7 +200,7 @@
       const btn = e.target.closest('[data-shape]');
       if (!btn) return;
       state.shape = btn.getAttribute('data-shape');
-      setGroupActive('shapeOptions', 'data-shape', state.shape);
+      setActive('shapeOptions', 'data-shape', state.shape);
       updateCalculator();
     });
 
@@ -251,7 +214,7 @@
       const btn = e.target.closest('[data-mat]');
       if (!btn) return;
       state.mat = btn.getAttribute('data-mat');
-      setGroupActive('materialOptions', 'data-mat', state.mat);
+      setActive('materialOptions', 'data-mat', state.mat);
       updateCalculator();
     });
 
@@ -259,7 +222,7 @@
       const btn = e.target.closest('[data-hw]');
       if (!btn) return;
       state.hw = btn.getAttribute('data-hw');
-      setGroupActive('hardwareOptions', 'data-hw', state.hw);
+      setActive('hardwareOptions', 'data-hw', state.hw);
       updateCalculator();
     });
 
@@ -267,11 +230,10 @@
       const btn = e.target.closest('[data-time]');
       if (!btn) return;
       state.timing = btn.getAttribute('data-time');
-      setGroupActive('timingOptions', 'data-time', state.timing);
+      setActive('timingOptions', 'data-time', state.timing);
       updateCalculator();
     });
 
-    // Portfolio presets -> populate calculator & scroll
     document.querySelectorAll('[data-preset-shape]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const s = btn.getAttribute('data-preset-shape');
@@ -279,7 +241,7 @@
         const m = btn.getAttribute('data-preset-mat');
         if (SHAPE_META[s]) {
           state.shape = s;
-          setGroupActive('shapeOptions', 'data-shape', s);
+          setActive('shapeOptions', 'data-shape', s);
         }
         if (!Number.isNaN(l) && range) {
           state.length = l;
@@ -287,7 +249,7 @@
         }
         if (MAT_META[m]) {
           state.mat = m;
-          setGroupActive('materialOptions', 'data-mat', m);
+          setActive('materialOptions', 'data-mat', m);
         }
         updateCalculator();
         document.getElementById('calculator')?.scrollIntoView({ behavior: 'smooth' });
@@ -295,9 +257,6 @@
     });
   }
 
-  /* =========================================================================
-     Photo Upload
-     ========================================================================= */
   function initPhotoUpload() {
     const zone = document.getElementById('uploadZone');
     const input = document.getElementById('photoInput');
@@ -360,9 +319,6 @@
     });
   }
 
-  /* =========================================================================
-     Modals, Phone Mask & Lead Form
-     ========================================================================= */
   function openModal(m) {
     if (!m) return;
     m.classList.add('is-open');
@@ -432,7 +388,7 @@
       const { minP, maxP, shape, mat, hw } = calculateKitchen();
       const lenStr = state.length.toFixed(1).replace('.', ',');
       const text = [
-        '✨ Заявка на расчёт кухни — «Хамелеон» (Оренбург)',
+        '🟢 Заявка на расчёт кухни — «Хамелеон» (Оренбург)',
         '────────────────────',
         `👤 Имя: ${name}`,
         `📞 Телефон: ${phone}`,
@@ -442,7 +398,7 @@
         `🎨 Фасады: ${mat.label}`,
         `⚙️ Фурнитура: ${hw.label}`,
         `📅 Сроки: ${state.timing}`,
-        `💰 Ориентир на сайте: ${minP.toLocaleString('ru-RU')} – ${maxP.toLocaleString('ru-RU')} ₽`,
+        `💰 Ориентир: ${minP.toLocaleString('ru-RU')} – ${maxP.toLocaleString('ru-RU')} ₽`,
         `📎 Фото/эскиз: ${state.photos.length ? `${state.photos.length} шт. (${state.photos.map((p) => p.file.name).join(', ')})` : 'не прикреплены'}`,
       ].join('\n');
 
@@ -480,9 +436,6 @@
     });
   }
 
-  /* =========================================================================
-     Mobile Menu & Owner Price Editor (PIN 5656)
-     ========================================================================= */
   function initMobileMenu() {
     const burger = document.getElementById('burgerBtn');
     const menu = document.getElementById('mobileMenu');
@@ -575,7 +528,7 @@
 
   syncContacts();
   initScroll();
-  initChameleonSwitcher();
+  initChameleonDock();
   initCalculator();
   initPhotoUpload();
   initPhoneMask();

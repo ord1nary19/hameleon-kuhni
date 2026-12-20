@@ -3,221 +3,249 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Кухни на заказ в Оренбурге «Хамелеон» — Расчёт цены онлайн и 3D-проект</title>
-  <meta name="description" content="Кухни на заказ по индивидуальным размерам в Оренбурге от салона «Хамелеон» (ТЦ Большой мебельный базар). Бесплатный замер, 3D-проект, честный расчёт стоимости за 30 секунд." />
+  <title>ХАМЕЛЕОН · Кухни на заказ в Оренбурге — Фабрика, 3D-проект и расчёт онлайн</title>
+  <meta name="description" content="Кухни на заказ в Оренбурге от салона «Хамелеон» (БМБ, место 15). Ульяновское производство на 33% выгоднее салонов. 15+ лет опыта, EGGER, AGT, FIRMAX, Hettich, BLUM." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body data-theme="cashmere">
+<body data-accent="lime">
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <!-- Header -->
+  <!-- Crisp Floating Pill Header -->
   <header class="header" id="header">
-    <div class="container header__inner">
-      <a href="#" class="brand" aria-label="На главную">
-        <span class="brand__mark" aria-hidden="true">Х</span>
-        <span class="brand__text">
-          <strong>ХАМЕЛЕОН</strong>
-          <small>Кухни на заказ · Оренбург</small>
-        </span>
-      </a>
+    <div class="container">
+      <div class="header__bar">
+        <a href="#" class="brand" aria-label="На главную">
+          <span class="brand__badge" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M12 8a4 4 0 1 0 4 4"/>
+              <circle cx="15" cy="9" r="1.2" fill="currentColor" stroke="none"/>
+            </svg>
+          </span>
+          <span class="brand__text">
+            <strong>ХАМЕЛЕОН</strong>
+            <small>Кухни · Оренбург</small>
+          </span>
+        </a>
 
-      <nav class="nav" aria-label="Навигация">
-        <a href="#portfolio">Проекты</a>
-        <a href="#calculator">Калькулятор</a>
-        <a href="#materials">Материалы</a>
-        <a href="#process">Как работаем</a>
-        <a href="#showroom">Салон</a>
-      </nav>
+        <nav class="nav" aria-label="Навигация">
+          <a href="#portfolio">Проекты</a>
+          <a href="#calculator">Калькулятор</a>
+          <a href="#materials">Материалы</a>
+          <a href="#process">Этапы</a>
+          <a href="#showroom">Салон в БМБ</a>
+        </nav>
 
-      <div class="header__actions">
-        <a href="tel:+79228294143" class="header__phone tabular" id="headerPhoneLink">+7 (922) 829-41-43</a>
-        <a href="#calculator" class="btn btn--primary btn--sm">Рассчитать кухню</a>
-        <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
+        <div class="header__right">
+          <a href="tel:+79228294143" class="header__tel tabular" id="headerPhoneLink">+7 (922) 829-41-43</a>
+          <a href="#calculator" class="btn btn--accent btn--sm">Узнать цену</a>
+          <button class="burger" id="burgerBtn" type="button" aria-label="Меню" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
       </div>
     </div>
 
     <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
       <div class="container mobile-menu__inner">
-        <a href="#portfolio" class="mobile-menu__link">Примеры кухонь</a>
-        <a href="#calculator" class="mobile-menu__link">Калькулятор расчёта</a>
-        <a href="#materials" class="mobile-menu__link">Фасады и фурнитура</a>
-        <a href="#process" class="mobile-menu__link">Этапы и гарантия</a>
-        <a href="#showroom" class="mobile-menu__link">Салон в Оренбурге</a>
+        <a href="#portfolio" class="mobile-menu__link">Проекты кухонь</a>
+        <a href="#calculator" class="mobile-menu__link">Калькулятор цены</a>
+        <a href="#materials" class="mobile-menu__link">Материалы и фурнитура</a>
+        <a href="#process" class="mobile-menu__link">Как работаем</a>
+        <a href="#showroom" class="mobile-menu__link">Салон в БМБ (место 15)</a>
         <div class="mobile-menu__cta">
-          <a href="#calculator" class="btn btn--primary btn--full">Рассчитать стоимость</a>
-          <a href="https://vk.ru/hameleon.kuhni" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--full">Написать в ВКонтакте</a>
+          <a href="#calculator" class="btn btn--accent btn--full">Рассчитать кухню</a>
+          <a href="https://vk.ru/hameleon.kuhni" target="_blank" rel="noopener noreferrer" class="btn btn--dark btn--full">Написать в ВКонтакте</a>
         </div>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- HERO WITH SIGNATURE "CHAMELEON" LIVE PALETTE & KITCHEN SWITCHER -->
+    <!-- UNIQUE ARCHITECTURAL BENTO HERO -->
     <section class="hero">
-      <div class="hero__wash hero__wash--left" aria-hidden="true"></div>
-      <div class="hero__wash hero__wash--right" aria-hidden="true"></div>
-
-      <div class="container hero__grid">
-        <div class="hero__content">
-          <div class="eyebrow-pill reveal">
-            <span class="dot"></span>
-            Оренбург · Собственный салон · Бесплатный замер и 3D-проект
-          </div>
-
-          <h1 class="hero__title reveal">
-            Кухни на заказ в Оренбурге, которые <em>подстраиваются</em> под ваш интерьер
-          </h1>
-
-          <p class="hero__lead reveal">
-            Проектируем и изготавливаем кухни точно в миллиметр под ваши стены, технику и бюджет.
-            Ответьте на 4 коротких вопроса в калькуляторе — рассчитаем ориентировочную стоимость и пришлём расчёт в ВК или Telegram.
-          </p>
-
-          <div class="hero__cta reveal">
-            <a href="#calculator" class="btn btn--primary btn--lg">
-              Рассчитать кухню за 30 сек
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
-              </svg>
-            </a>
-            <a href="https://vk.ru/hameleon.kuhni" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--lg">
-              Написать в ВКонтакте
-            </a>
-          </div>
-
-          <!-- Signature "Chameleon Effect" Theme & Mood Switcher -->
-          <div class="chameleon-bar reveal" aria-label="Эффект Хамелеона — переключение оттенков кухни">
-            <span class="chameleon-bar__label">Эффект «Хамелеона» — примерьте оттенок:</span>
-            <div class="swatch-row" id="heroSwatches">
-              <button type="button" class="swatch-btn is-active" data-theme-pick="cashmere">
-                <span class="swatch-dot" style="background:#d9cec1;"></span>
-                <span>Кашемир и дуб</span>
-              </button>
-              <button type="button" class="swatch-btn" data-theme-pick="sage">
-                <span class="swatch-dot" style="background:#7d9483;"></span>
-                <span>Шалфей и орех</span>
-              </button>
-              <button type="button" class="swatch-btn" data-theme-pick="graphite">
-                <span class="swatch-dot" style="background:#3e4347;"></span>
-                <span>Графит и кварц</span>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero__visual reveal">
-          <div class="hero-stage">
-            <img src="assets/kitchen-cashmere.jpg" alt="Кухня на заказ Кашемир и дуб в Оренбурге" class="hero-stage__img is-active" data-stage-img="cashmere" width="760" height="570" />
-            <img src="assets/kitchen-sage.jpg" alt="Кухня на заказ Шалфей и орех в Оренбурге" class="hero-stage__img" data-stage-img="sage" width="760" height="570" />
-            <img src="assets/kitchen-graphite.jpg" alt="Кухня на заказ Графит с островом в Оренбурге" class="hero-stage__img" data-stage-img="graphite" width="760" height="570" />
-
-            <div class="hero-caption" id="heroCaption">
-              <div>
-                <strong id="heroCaptionTitle">Угловая кухня «Кашемир + дуб» · 3,4 м</strong>
-                <small id="heroCaptionMeta">МДФ софт-тач, столешница под дуб, подсветка в профиль</small>
-              </div>
-              <span class="hero-caption__price tabular" id="heroCaptionPrice">от 132 000 ₽</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Calm Trust Metrics Strip -->
       <div class="container">
-        <div class="metrics-strip reveal">
-          <div class="metric">
-            <strong>15+ лет</strong>
-            <span>Опыт и фабричное производство — до 33% выгоднее салонов</span>
+        <!-- Top Headline + Chameleon Color Dock -->
+        <div class="hero-top reveal">
+          <div class="hero-top__main">
+            <div class="geo-tag">
+              <span class="geo-tag__dot"></span>
+              Оренбург · БМБ, вход № 3, место 15 · Ежедневно 10:00–20:00
+            </div>
+            <h1 class="hero__title">
+              Кухни на заказ <span class="accent-word">под ваш характер</span> и точные размеры
+            </h1>
           </div>
-          <div class="metric">
-            <strong>0 ₽</strong>
-            <span>Бесплатный замер по Оренбургу и 3D-проект</span>
+
+          <div class="hero-top__side">
+            <p class="hero__lead">
+              Фабричное ульяновское производство с опытом более 15 лет.
+              Без посредников и салонных наценок — ответьте на 4 вопроса и получите расчёт под ваш бюджет.
+            </p>
+            <div class="hero__btns">
+              <a href="#calculator" class="btn btn--accent btn--lg">
+                Рассчитать за 30 сек
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a href="https://vk.ru/hameleon.kuhni" target="_blank" rel="noopener noreferrer" class="btn btn--soft btn--lg">
+                Группа ВК
+              </a>
+            </div>
           </div>
-          <div class="metric">
-            <strong>30 дней</strong>
-            <span>Изготовление по договору · замерщик сам собирает кухню</span>
+        </div>
+
+        <!-- Asymmetric Bento Visual Grid -->
+        <div class="bento-hero">
+          <!-- Main Kitchen Stage Tile -->
+          <div class="bento-stage reveal">
+            <img src="assets/kitchen-sage.jpg" alt="Кухня на заказ Шалфей и орех — Хамелеон Оренбург" class="stage-img is-active" data-stage="lime" width="840" height="630" />
+            <img src="assets/kitchen-cashmere.jpg" alt="Кухня на заказ Кашемир и дуб — Хамелеон Оренбург" class="stage-img" data-stage="terracotta" width="840" height="630" />
+            <img src="assets/kitchen-graphite.jpg" alt="Кухня на заказ Графит с островом — Хамелеон Оренбург" class="stage-img" data-stage="indigo" width="840" height="630" />
+            <img src="assets/materials-studio.jpg" alt="Образцы материалов в салоне Хамелеон" class="stage-img" data-stage="emerald" width="840" height="630" />
+
+            <!-- Floating Chameleon Live Mood Switcher -->
+            <div class="chameleon-dock" id="chameleonDock" aria-label="Эффект Хамелеона — переключить стиль">
+              <span class="chameleon-dock__lbl">Эффект Хамелеона:</span>
+              <div class="dock-pills">
+                <button type="button" class="dock-btn is-active" data-pick-accent="lime">
+                  <i style="background:#3aa616;"></i>Лайм
+                </button>
+                <button type="button" class="dock-btn" data-pick-accent="emerald">
+                  <i style="background:#1c856b;"></i>Шалфей
+                </button>
+                <button type="button" class="dock-btn" data-pick-accent="terracotta">
+                  <i style="background:#d9542b;"></i>Терракота
+                </button>
+                <button type="button" class="dock-btn" data-pick-accent="indigo">
+                  <i style="background:#2d6cdf;"></i>Индиго
+                </button>
+              </div>
+            </div>
           </div>
-          <div class="metric">
-            <strong>12 мес.</strong>
-            <span>Официальная гарантия и бесплатное обслуживание</span>
+
+          <!-- Right Stacked Bento Facts -->
+          <div class="bento-stack">
+            <div class="bento-tile bento-tile--accent reveal">
+              <span class="tile-eyebrow">Прямое производство</span>
+              <strong class="tile-big tabular">−33%</strong>
+              <p>выгоднее обычных мебельных салонов благодаря ульяновской фабрике без лишних посредников</p>
+            </div>
+
+            <div class="bento-tile bento-tile--dark reveal">
+              <div class="tile-split">
+                <div>
+                  <span class="tile-eyebrow">Срок по договору</span>
+                  <strong class="tile-mid tabular">30 дней</strong>
+                </div>
+                <div class="tile-div"></div>
+                <div>
+                  <span class="tile-eyebrow">Опыт работы</span>
+                  <strong class="tile-mid tabular">15+ лет</strong>
+                </div>
+              </div>
+              <p>Тот же мастер, который приезжает на бесплатный замер, лично собирает вашу кухню.</p>
+            </div>
+
+            <div class="bento-tile bento-tile--white reveal">
+              <div class="tile-row">
+                <span class="tile-check">✓</span>
+                <div>
+                  <strong>Бесплатный замер и 3D-проект</strong>
+                  <small>Привезём образцы EGGER, AGT, эмали и фурнитуры</small>
+                </div>
+              </div>
+              <div class="tile-row">
+                <span class="tile-check">✓</span>
+                <div>
+                  <strong>Гарантия 12 месяцев</strong>
+                  <small>Официальный договор и бесплатное обслуживание</small>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- PORTFOLIO SHOWCASE -->
+    <!-- ASYMMETRIC PORTFOLIO SHOWCASE -->
     <section class="section" id="portfolio">
       <div class="container">
-        <div class="section__head reveal">
-          <span class="eyebrow">Реализованные решения</span>
-          <h2>Примеры кухонь в разных стилях и бюджетах</h2>
-          <p class="section__sub">Любой проект адаптируем под планировку вашей квартиры или дома в Оренбурге — подберём материалы под нужный бюджет без потери в качестве фурнитуры.</p>
+        <div class="sec-head sec-head--row reveal">
+          <div>
+            <span class="sec-tag">Проекты и форматы</span>
+            <h2>Решения под любую планировку</h2>
+          </div>
+          <p class="sec-desc">От компактной прямой кухни 1,8 м в студию до углового гарнитура до потолка или просторной кухни с островом.</p>
         </div>
 
-        <div class="portfolio-grid">
-          <article class="project-card reveal">
-            <div class="project-card__media">
-              <img src="assets/kitchen-cashmere.jpg" alt="Угловая кухня до потолка Кашемир и дуб" width="600" height="450" />
-              <span class="project-card__tag">Угловая · до потолка</span>
+        <div class="work-bento">
+          <!-- Featured Large Project -->
+          <article class="work-card work-card--wide reveal">
+            <div class="work-card__img">
+              <img src="assets/kitchen-graphite.jpg" alt="Кухня-гостиная Графит и рифлёный орех с островом" width="800" height="560" />
+              <span class="work-pill">Хит · Кухня с островом</span>
             </div>
-            <div class="project-card__body">
-              <div class="project-card__meta">
-                <span>Размер: 2,4 × 1,8 м</span>
-                <span>Срок: 22 дня</span>
+            <div class="work-card__content">
+              <div class="work-specs">
+                <span>4,8 п.м.</span>
+                <span>AGT / HPL + кварц</span>
+                <span>BLUM</span>
               </div>
-              <h3>Неоклассика без ручек «Кашемир и тёплый дуб»</h3>
-              <p>Фасады МДФ софт-тач с интегрированным профилем Gola, скрытая тёплая LED-подсветка, встроенный духовой шкаф и пенал под холодильник.</p>
-              <div class="project-card__foot">
-                <strong class="tabular">~ 135 000 ₽</strong>
-                <button type="button" class="text-btn" data-preset-shape="corner" data-preset-len="3.6" data-preset-mat="agt">
-                  Рассчитать такую же →
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-card__media">
-              <img src="assets/kitchen-sage.jpg" alt="Кухня Шалфей с барной стойкой и латунными ручками" width="600" height="450" />
-              <span class="project-card__tag">С полуостровом</span>
-            </div>
-            <div class="project-card__body">
-              <div class="project-card__meta">
-                <span>Размер: 2,6 × 1,6 м</span>
-                <span>Срок: 25 дней</span>
-              </div>
-              <h3>Уютная кухня «Шалфей софт-тач» с барной зоной</h3>
-              <p>Матовые фасады МДФ в оттенке пыльный шалфей, тёплая столешница под орех, матовая латунная фурнитура и компактная зона для завтраков.</p>
-              <div class="project-card__foot">
-                <strong class="tabular">~ 148 000 ₽</strong>
-                <button type="button" class="text-btn" data-preset-shape="u" data-preset-len="4.0" data-preset-mat="enamel">
-                  Рассчитать такую же →
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-card__media">
-              <img src="assets/kitchen-graphite.jpg" alt="Современная кухня Графит с островом и рифлёным орехом" width="600" height="450" />
-              <span class="project-card__tag">С островом · Премиум</span>
-            </div>
-            <div class="project-card__body">
-              <div class="project-card__meta">
-                <span>Размер: 3,8 м + остров</span>
-                <span>Срок: 28 дней</span>
-              </div>
-              <h3>Кухня-гостиная «Графит и рифлёный орех»</h3>
-              <p>Антипальчиковый пластик HPL в матовом графите, верхние фасады с текстурой дерева, столешница и остров из кварцевого камня, доводчики Blum.</p>
-              <div class="project-card__foot">
+              <h3>Современная кухня-гостиная «Графит и рифлёный орех»</h3>
+              <p>Матовые антипальчиковые фасады, верхний ярус с текстурой дерева, остров со столешницей под мрамор и скрытая тёплая подсветка.</p>
+              <div class="work-card__foot">
                 <strong class="tabular">~ 215 000 ₽</strong>
-                <button type="button" class="text-btn" data-preset-shape="island" data-preset-len="4.8" data-preset-mat="hpl">
-                  Рассчитать такую же →
+                <button type="button" class="pill-action" data-preset-shape="island" data-preset-len="4.8" data-preset-mat="hpl">
+                  Рассчитать похожую →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Compact Project 2 -->
+          <article class="work-card reveal">
+            <div class="work-card__img">
+              <img src="assets/kitchen-cashmere.jpg" alt="Угловая кухня Кашемир и тёплый дуб до потолка" width="600" height="450" />
+              <span class="work-pill">Угловая · до потолка</span>
+            </div>
+            <div class="work-card__content">
+              <div class="work-specs">
+                <span>3,6 п.м.</span>
+                <span>AGT софт-тач</span>
+                <span>Hettich</span>
+              </div>
+              <h3>Неоклассика без ручек «Кашемир + дуб»</h3>
+              <p>Профиль Gola, пенал под встроенную технику и максимум хранения под самый потолок.</p>
+              <div class="work-card__foot">
+                <strong class="tabular">~ 135 000 ₽</strong>
+                <button type="button" class="pill-action" data-preset-shape="corner" data-preset-len="3.6" data-preset-mat="agt">
+                  Рассчитать →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Compact Project 3 -->
+          <article class="work-card reveal">
+            <div class="work-card__img">
+              <img src="assets/kitchen-sage.jpg" alt="Кухня Шалфей с барной зоной и латунной фурнитурой" width="600" height="450" />
+              <span class="work-pill">С полуостровом</span>
+            </div>
+            <div class="work-card__content">
+              <div class="work-specs">
+                <span>4,0 п.м.</span>
+                <span>МДФ эмаль</span>
+                <span>FIRMAX</span>
+              </div>
+              <h3>Уютная кухня «Шалфей и орех» с барной зоной</h3>
+              <p>Матовая эмаль, столешница Кедр 38 мм под орех, матовая латунь и уютный завтрак-остров.</p>
+              <div class="work-card__foot">
+                <strong class="tabular">~ 148 000 ₽</strong>
+                <button type="button" class="pill-action" data-preset-shape="u" data-preset-len="4.0" data-preset-mat="enamel">
+                  Рассчитать →
                 </button>
               </div>
             </div>
@@ -226,294 +254,276 @@
       </div>
     </section>
 
-    <!-- 4-STEP INTERACTIVE KITCHEN CALCULATOR + PHOTO UPLOAD -->
-    <section class="section section--dark" id="calculator">
-      <div class="calc-wash calc-wash--1" aria-hidden="true"></div>
-      <div class="calc-wash calc-wash--2" aria-hidden="true"></div>
-
+    <!-- LIGHT ARCHITECTURAL BLUEPRINT CALCULATOR -->
+    <section class="section section--blueprint" id="calculator">
       <div class="container">
-        <div class="section__head section__head--dark reveal">
-          <span class="eyebrow eyebrow--warm">Онлайн-расчёт за 30 секунд</span>
-          <h2>Рассчитайте стоимость вашей кухни</h2>
-          <p class="section__sub">Выберите форму, примерную длину, материал фасадов и желаемые сроки — сразу увидите ориентировочный бюджет и сможете отправить параметры мастеру без лишних переписок.</p>
+        <div class="sec-head sec-head--row reveal">
+          <div>
+            <span class="sec-tag">Чертёжный калькулятор</span>
+            <h2>Рассчитайте бюджет кухни онлайн</h2>
+          </div>
+          <p class="sec-desc">Ответьте на 4 шага и прикрепите фото помещения по желанию — сразу увидите ориентир и отправите готовую заявку в ВК или Telegram.</p>
         </div>
 
-        <div class="calc-grid">
-          <div class="calc-panel reveal">
-            <!-- Step 1: Shape -->
-            <div class="calc-block">
-              <div class="calc-block__head"><span>01</span> Форма кухни</div>
-              <div class="option-grid option-grid--4" id="shapeOptions" role="radiogroup" aria-label="Форма кухни">
-                <button type="button" class="opt-btn" data-shape="straight">
-                  <svg width="26" height="20" viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="6" width="22" height="8" rx="2"/></svg>
+        <div class="calc-layout">
+          <!-- Left Crisp Drafting Card -->
+          <div class="draft-board reveal">
+            <div class="draft-step">
+              <div class="draft-step__head">
+                <span class="step-pill">Шаг 1</span>
+                <strong>Выберите форму гарнитура</strong>
+              </div>
+              <div class="shape-grid" id="shapeOptions" role="radiogroup" aria-label="Форма кухни">
+                <button type="button" class="shape-btn" data-shape="straight">
+                  <svg width="30" height="22" viewBox="0 0 30 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="26" height="8" rx="2"/></svg>
                   <span>Прямая</span>
                 </button>
-                <button type="button" class="opt-btn is-active" data-shape="corner">
-                  <svg width="26" height="20" viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h20v6H10v7H3V4z"/></svg>
+                <button type="button" class="shape-btn is-active" data-shape="corner">
+                  <svg width="30" height="22" viewBox="0 0 30 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h24v6H11v8H3V4z"/></svg>
                   <span>Угловая</span>
                 </button>
-                <button type="button" class="opt-btn" data-shape="u">
-                  <svg width="26" height="20" viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h20v13h-6V9H9v8H3V4z"/></svg>
+                <button type="button" class="shape-btn" data-shape="u">
+                  <svg width="30" height="22" viewBox="0 0 30 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h24v14h-7V10H10v8H3V4z"/></svg>
                   <span>П-образная</span>
                 </button>
-                <button type="button" class="opt-btn" data-shape="island">
-                  <svg width="26" height="20" viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="22" height="6" rx="1.5"/><rect x="7" y="13" width="12" height="4.5" rx="1.5"/></svg>
+                <button type="button" class="shape-btn" data-shape="island">
+                  <svg width="30" height="22" viewBox="0 0 30 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="26" height="6" rx="1.5"/><rect x="8" y="13" width="14" height="5" rx="1.5"/></svg>
                   <span>С островом</span>
                 </button>
               </div>
             </div>
 
-            <!-- Step 2: Length slider -->
-            <div class="calc-block">
-              <div class="calc-block__head calc-block__head--split">
-                <div><span>02</span> Общая длина гарнитура</div>
-                <strong class="range-val tabular" id="lengthDisplay">3,4 погонных метра</strong>
-              </div>
-              <div class="range-wrap">
-                <input type="range" id="lengthRange" min="1.8" max="6.0" step="0.2" value="3.4" aria-label="Длина кухни в погонных метрах" />
-                <div class="range-marks tabular">
-                  <span>1,8 м (студия)</span>
-                  <span>3,4 м (стандарт)</span>
-                  <span>6,0 м (дом)</span>
+            <div class="draft-step">
+              <div class="draft-step__head draft-step__head--split">
+                <div>
+                  <span class="step-pill">Шаг 2</span>
+                  <strong>Длина кухни (погонные метры)</strong>
                 </div>
+                <span class="len-readout tabular" id="lengthDisplay">3,4 п.м.</span>
+              </div>
+              <input type="range" class="len-slider" id="lengthRange" min="1.8" max="6.0" step="0.2" value="3.4" aria-label="Длина кухни" />
+              <div class="len-ticks tabular">
+                <span>1,8 м · студия</span>
+                <span>3,4 м · стандарт</span>
+                <span>6,0 м · дом</span>
               </div>
             </div>
 
-            <!-- Step 3: Material -->
-            <div class="calc-block">
-              <div class="calc-block__head"><span>03</span> Материал фасадов</div>
-              <div class="material-grid" id="materialOptions" role="radiogroup" aria-label="Материал фасадов">
-                <button type="button" class="mat-card" data-mat="ldsp">
-                  <strong>ЛДСП Egger</strong>
-                  <small>Практичный бюджетный вариант</small>
+            <div class="draft-step">
+              <div class="draft-step__head">
+                <span class="step-pill">Шаг 3</span>
+                <strong>Материал фасадов</strong>
+              </div>
+              <div class="mat-grid" id="materialOptions" role="radiogroup" aria-label="Материал фасадов">
+                <button type="button" class="mat-btn" data-mat="ldsp">
+                  <strong>EGGER (Австрия)</strong>
+                  <small>Практичный ЛДСП в пластике</small>
                 </button>
-                <button type="button" class="mat-card" data-mat="film">
-                  <strong>МДФ в плёнке ПВХ</strong>
-                  <small>Сотни оттенков и фрезеровки</small>
+                <button type="button" class="mat-btn" data-mat="film">
+                  <strong>МДФ в плёнке</strong>
+                  <small>Выгодная база + фрезеровки</small>
                 </button>
-                <button type="button" class="mat-card is-active" data-mat="agt">
+                <button type="button" class="mat-btn is-active" data-mat="agt">
                   <strong>AGT софт-тач</strong>
-                  <small>Бархатный мат, хит продаж</small>
+                  <small>Бархатный мат · хит</small>
                 </button>
-                <button type="button" class="mat-card" data-mat="hpl">
-                  <strong>Пластик HPL / Fenix</strong>
-                  <small>Сверхстойкий, антипальцы</small>
+                <button type="button" class="mat-btn" data-mat="hpl">
+                  <strong>Пластик HPL</strong>
+                  <small>Максимальная износостойкость</small>
                 </button>
-                <button type="button" class="mat-card" data-mat="enamel">
-                  <strong>МДФ в эмали</strong>
-                  <small>Любой цвет по RAL/NCS</small>
+                <button type="button" class="mat-btn" data-mat="enamel">
+                  <strong>МДФ эмаль</strong>
+                  <small>Любой оттенок по RAL/NCS</small>
                 </button>
               </div>
             </div>
 
-            <!-- Step 4: Hardware & Timeline -->
-            <div class="calc-block calc-block--two">
+            <div class="draft-step draft-step--cols">
               <div>
-                <div class="calc-block__head"><span>04</span> Фурнитура</div>
-                <div class="pill-stack" id="hardwareOptions">
-                  <button type="button" class="pill-opt" data-hw="firmax">FIRMAX (выгодная альтернатива Blum)</button>
-                  <button type="button" class="pill-opt is-active" data-hw="hettich">Hettich (немецкие доводчики)</button>
-                  <button type="button" class="pill-opt" data-hw="blum">BLUM (премиум-класс)</button>
+                <div class="draft-step__head">
+                  <span class="step-pill">Шаг 4</span>
+                  <strong>Фурнитура</strong>
+                </div>
+                <div class="stack-opts" id="hardwareOptions">
+                  <button type="button" class="stack-btn" data-hw="firmax">FIRMAX (альтернатива Blum)</button>
+                  <button type="button" class="stack-btn is-active" data-hw="hettich">Hettich (Германия)</button>
+                  <button type="button" class="stack-btn" data-hw="blum">BLUM (премиум-класс)</button>
                 </div>
               </div>
               <div>
-                <div class="calc-block__head"><span>05</span> Когда нужна кухня?</div>
-                <div class="pill-stack" id="timingOptions">
-                  <button type="button" class="pill-opt is-active" data-time="В ближайший месяц">В ближайший месяц</button>
-                  <button type="button" class="pill-opt" data-time="Через 1–3 месяца (идёт ремонт)">Через 1–3 месяца (идёт ремонт)</button>
-                  <button type="button" class="pill-opt" data-time="Пока прицениваюсь">Пока прицениваюсь</button>
+                <div class="draft-step__head">
+                  <span class="step-pill">Сроки</span>
+                  <strong>Когда планируете установку?</strong>
+                </div>
+                <div class="stack-opts" id="timingOptions">
+                  <button type="button" class="stack-btn is-active" data-time="В ближайший месяц">В ближайший месяц</button>
+                  <button type="button" class="stack-btn" data-time="Через 1–3 месяца (идёт ремонт)">Через 1–3 мес. (идёт ремонт)</button>
+                  <button type="button" class="stack-btn" data-time="Пока прицениваюсь">Пока прицениваюсь</button>
                 </div>
               </div>
             </div>
 
-            <!-- Optional Photo / Sketch Upload -->
-            <div class="calc-block">
-              <div class="calc-block__head"><span>06</span> Прикрепить фото помещения или эскиз <small>(необязательно)</small></div>
-              <div class="upload-zone" id="uploadZone">
+            <div class="draft-step">
+              <div class="draft-step__head">
+                <span class="step-pill">Фото</span>
+                <strong>Прикрепить фото кухни или эскиз <small>(необязательно)</small></strong>
+              </div>
+              <div class="dropzone" id="uploadZone">
                 <input type="file" id="photoInput" accept="image/*" multiple hidden />
-                <div class="upload-zone__inner">
-                  <span class="upload-zone__ico" aria-hidden="true">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                <div class="dropzone__row">
+                  <span class="dropzone__ico" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
                   </span>
                   <div>
-                    <strong>Выбрать фото кухни, планировки или понравившийся пример</strong>
-                    <small>До 5 фото — дизайнер точнее просчитает проект с учётом труб, котла и углов</small>
+                    <strong>Нажмите, чтобы выбрать фото с телефона (до 5 шт.)</strong>
+                    <small>Поможет учесть газовый котёл, трубы, ниши и углы сразу при расчёте</small>
                   </div>
                 </div>
-                <div class="upload-previews" id="uploadPreviews" aria-live="polite"></div>
+                <div class="dropzone__thumbs" id="uploadPreviews" aria-live="polite"></div>
               </div>
             </div>
           </div>
 
-          <!-- Summary & Lead Form -->
-          <aside class="summary-card reveal" aria-label="Предварительный расчёт и заявка">
-            <div class="summary-card__top">
-              <span class="summary-eyebrow">Ориентировочная стоимость</span>
-              <div class="summary-price tabular" id="calcPriceDisplay">122 000 – 142 000 ₽</div>
-              <div class="summary-sub-row">
-                <span>Замер и 3D-проект: <strong>0 ₽</strong></span>
-                <span>Срок: <strong id="calcTermDisplay">20–25 дней</strong></span>
+          <!-- Right Spec Ticket (Charcoal + Accent) -->
+          <aside class="spec-ticket reveal" aria-label="Смета и отправка заявки">
+            <div class="spec-ticket__head">
+              <span class="ticket-kicker">Предварительная смета</span>
+              <div class="ticket-price tabular" id="calcPriceDisplay">126 000 – 146 000 ₽</div>
+              <div class="ticket-badges">
+                <span>Замер + 3D: <b>0 ₽</b></span>
+                <span>Срок: <b id="calcTermDisplay">до 30 дней</b></span>
               </div>
             </div>
 
-            <ul class="summary-list" id="calcBreakdown"></ul>
+            <ul class="ticket-list" id="calcBreakdown"></ul>
 
-            <form class="lead-form" id="leadForm" novalidate>
-              <div class="field">
+            <form class="ticket-form" id="leadForm" novalidate>
+              <div class="t-field">
                 <label for="clientName">Ваше имя</label>
-                <input type="text" id="clientName" placeholder="Например, Анна" autocomplete="name" required />
+                <input type="text" id="clientName" placeholder="Например, Ольга" autocomplete="name" required />
               </div>
-
-              <div class="field">
+              <div class="t-field">
                 <label for="clientPhone">Телефон</label>
                 <input type="tel" id="clientPhone" placeholder="+7 (922) 000-00-00" autocomplete="tel" required />
               </div>
-
-              <div class="field">
-                <label>Куда прислать точный расчёт и 3D-идеи?</label>
-                <div class="channel-grid">
-                  <label class="ch-opt">
-                    <input type="radio" name="channel" value="ВКонтакте" checked />
-                    <span>ВКонтакте</span>
-                  </label>
-                  <label class="ch-opt">
-                    <input type="radio" name="channel" value="Telegram" />
-                    <span>Telegram</span>
-                  </label>
-                  <label class="ch-opt">
-                    <input type="radio" name="channel" value="Звонок" />
-                    <span>Звонок</span>
-                  </label>
+              <div class="t-field">
+                <label>Куда прислать расчёт и 3D-проект?</label>
+                <div class="ch-row">
+                  <label class="ch-chip"><input type="radio" name="channel" value="ВКонтакте" checked /><span>ВКонтакте</span></label>
+                  <label class="ch-chip"><input type="radio" name="channel" value="Telegram" /><span>Telegram</span></label>
+                  <label class="ch-chip"><input type="radio" name="channel" value="Звонок" /><span>Звонок</span></label>
                 </div>
               </div>
 
               <div class="form-error" id="formError" hidden role="alert"></div>
 
-              <button type="submit" class="btn btn--primary btn--lg btn--full">
+              <button type="submit" class="btn btn--accent btn--lg btn--full">
                 Получить точный расчёт
               </button>
-              <p class="form-note">Расчёт ни к чему не обязывает — подготовим 2–3 варианта под ваш бюджет.</p>
+              <p class="ticket-note">Расчёт готов в течение 24 часов · Ни к чему не обязывает</p>
             </form>
           </aside>
         </div>
       </div>
     </section>
 
-    <!-- MATERIALS & SHOWROOM QUALITY -->
-    <section class="section section--tinted" id="materials">
+    <!-- MATERIALS & QUALITY BENTO -->
+    <section class="section" id="materials">
       <div class="container">
-        <div class="split-grid">
-          <div class="split-media reveal">
-            <img src="assets/materials-studio.jpg" alt="Образцы фасадов МДФ, AGT, натурального дуба, камня и фурнитуры в салоне Хамелеон" width="720" height="540" />
-            <div class="split-badge">
-              <strong>Все образцы можно потрогать вживую</strong>
-              <span>Приезжайте в салон или дизайнер привезёт палитру с собой на замер</span>
+        <div class="mat-bento">
+          <div class="mat-bento__photo reveal">
+            <img src="assets/materials-studio.jpg" alt="Образцы материалов и фурнитуры в салоне Хамелеон Оренбург" width="760" height="570" />
+            <div class="mat-bento__cap">
+              <strong>Все образцы — вживую в БМБ, место № 15</strong>
+              <span>Можно сравнить ход ящиков FIRMAX, Hettich и BLUM прямо на стенде</span>
             </div>
           </div>
 
-          <div class="split-copy reveal">
-            <span class="eyebrow">Материалы и комплектация</span>
-            <h2>Собираем кухни, которые радуют каждый день</h2>
-            <p class="section__sub">Подбираем фасады, столешницы и фурнитуру так, чтобы кухня не боялась пара, воды и активной готовки.</p>
-
-            <div class="feature-list">
-              <div class="feature-item">
-                <span class="f-idx">01</span>
-                <div>
-                  <h3>Влагостойкие корпуса и кромка PUR</h3>
-                  <p>Торцы фасадов и корпусов защищены от разбухания рядом с мойкой, духовкой и посудомойкой.</p>
-                </div>
-              </div>
-              <div class="feature-item">
-                <span class="f-idx">02</span>
-                <div>
-                  <h3>Фурнитура FIRMAX, Hettich и BLUM</h3>
-                  <p>В салоне можно вживую сравнить разные механизмы открывания и плавность доводчиков. Столешницы Кедр 38 мм, EGGER и искусственный камень.</p>
-                </div>
-              </div>
-              <div class="feature-item">
-                <span class="f-idx">03</span>
-                <div>
-                  <h3>Один мастер — от замера до сборки</h3>
-                  <p>Тот же специалист, который приезжает на замер, сам устанавливает вашу кухню: аккуратно прячет газовые котлы, трубы и выступы без зазоров.</p>
-                </div>
-              </div>
+          <div class="mat-bento__cards">
+            <div class="info-tile reveal">
+              <span class="info-tile__num">01</span>
+              <h3>Австрийский EGGER и столешницы Кедр 38 мм</h3>
+              <p>Влагостойкие корпуса, фартуки «Стеклопласта», каменные мойки и столешницы, которые спокойно держат пар, воду и горячую посуду.</p>
+            </div>
+            <div class="info-tile reveal">
+              <span class="info-tile__num">02</span>
+              <h3>Фурнитура под любой бюджет</h3>
+              <p>Комплектуем кухни надёжным FIRMAX (выгодная альтернатива Blum), немецким Hettich или премиальным BLUM — ничего не скрипит и не провисает.</p>
+            </div>
+            <div class="info-tile reveal">
+              <span class="info-tile__num">03</span>
+              <h3>Один мастер от замера до сборки</h3>
+              <p>Специалист, который замерял вашу кухню, лично устанавливает её — идеально обходит газовый котёл, трубы и неровные углы.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 4-STEP PROCESS -->
-    <section class="section" id="process">
+    <!-- CLEAN 4-STEP HORIZONTAL PROCESS -->
+    <section class="section section--soft" id="process">
       <div class="container">
-        <div class="section__head section__head--center reveal">
-          <span class="eyebrow">От идеи до готовой кухни</span>
-          <h2>Как проходит работа</h2>
+        <div class="sec-head reveal">
+          <span class="sec-tag">Прозрачная работа</span>
+          <h2>4 шага до новой кухни за 30 дней</h2>
         </div>
 
-        <div class="steps-grid">
-          <div class="step-card reveal">
-            <span class="step-num">01</span>
-            <h3>Предварительный расчёт</h3>
-            <p>Вы заполняете калькулятор или пишете нам в ВК — мы сразу сориентируем по бюджету и материалам.</p>
+        <div class="process-row">
+          <div class="p-step reveal">
+            <span class="p-step__k">01</span>
+            <h3>Онлайн-расчёт</h3>
+            <p>Заполняете калькулятор или пишете в ВК — за 24 часа даём понятную вилку бюджета.</p>
           </div>
-          <div class="step-card reveal">
-            <span class="step-num">02</span>
-            <h3>Бесплатный замер и 3D-проект</h3>
-            <p>Мастер приезжает с образцами фасадов, снимает точные размеры и делает понятный 3D-проект будущей кухни.</p>
+          <div class="p-step reveal">
+            <span class="p-step__k">02</span>
+            <h3>Замер и 3D-проект</h3>
+            <p>Бесплатный выезд по Оренбургу с образцами фасадов и точная 3D-визуализация.</p>
           </div>
-          <div class="step-card reveal">
-            <span class="step-num">03</span>
-            <h3>Договор и производство</h3>
-            <p>Фиксируем цену и сроки в договоре, запускаем кухню в работу и держим вас в курсе готовности.</p>
+          <div class="p-step reveal">
+            <span class="p-step__k">03</span>
+            <h3>Фабрика (до 30 дней)</h3>
+            <p>Фиксируем цену в договоре и изготавливаем кухню на ульяновском производстве.</p>
           </div>
-          <div class="step-card reveal">
-            <span class="step-num">04</span>
-            <h3>Доставка и чистый монтаж</h3>
-            <p>Аккуратно привозим, устанавливаем кухню, регулируем фасады, подключаем подсветку и оставляем порядок.</p>
+          <div class="p-step reveal">
+            <span class="p-step__k">04</span>
+            <h3>Доставка и сборка</h3>
+            <p>Привозим, устанавливаем, регулируем фасады и выдаём гарантию на 12 месяцев.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SHOWROOM CONTACTS IN ORENBURG -->
-    <section class="section section--tinted" id="showroom">
+    <!-- SHOWROOM BANNER -->
+    <section class="section" id="showroom">
       <div class="container">
-        <div class="showroom-card reveal">
-          <div class="showroom-card__copy">
-            <span class="eyebrow">Салон в Оренбурге</span>
-            <h2>Приходите посмотреть образцы вживую</h2>
-            <p>Поможем подобрать идеальное сочетание фасадов, столешницы и ручек, а также составим бесплатный 3D-проект вашей будущей кухни прямо при вас.</p>
+        <div class="showroom-box reveal">
+          <div class="showroom-box__left">
+            <span class="showroom-tag">Салон «Хамелеон» · Оренбург</span>
+            <h2>Ждём вас в ТЦ «Большой мебельный базар»</h2>
+            <p>Заходите через вход № 3 и идите прямо до конца — <strong>место № 15</strong>. Посмотрите материалы вживую и получите бесплатный 3D-проект.</p>
 
-            <div class="contact-details">
-              <div class="c-row">
-                <span>Адрес салона</span>
-                <strong>г. Оренбург, ул. Терешковой, 281/3, корп. 1<br /><small>ТЦ «Большой мебельный базар», вход № 3, прямо до конца — место № 15</small></strong>
+            <div class="showroom-meta">
+              <div>
+                <span>Адрес</span>
+                <strong>ул. Терешковой, 281/3, корп. 1 (БМБ, место 15)</strong>
               </div>
-              <div class="c-row">
+              <div>
                 <span>Режим работы</span>
-                <strong>Ежедневно с 10:00 до 20:00 (без выходных)</strong>
+                <strong>Ежедневно с 10:00 до 20:00</strong>
               </div>
-              <div class="c-row">
-                <span>Телефоны</span>
-                <strong>
-                  <a href="tel:+79228294143" id="displayPhoneLink">+7 (922) 829-41-43</a>
-                </strong>
-              </div>
-              <div class="c-row">
-                <span>ВКонтакте</span>
-                <strong><a href="https://vk.ru/hameleon.kuhni" target="_blank" rel="noopener noreferrer">vk.ru/hameleon.kuhni</a></strong>
+              <div>
+                <span>Телефон</span>
+                <strong><a href="tel:+79228294143" id="displayPhoneLink">+7 (922) 829-41-43</a></strong>
               </div>
             </div>
           </div>
 
-          <div class="showroom-card__actions">
-            <a href="#calculator" class="btn btn--primary btn--lg btn--full">Рассчитать кухню онлайн</a>
+          <div class="showroom-box__right">
+            <a href="#calculator" class="btn btn--accent btn--lg btn--full">Рассчитать кухню</a>
             <a href="https://vk.ru/hameleon.kuhni" target="_blank" rel="noopener noreferrer" class="btn btn--vk btn--lg btn--full">
-              Написать в группу ВК
+              Написать в vk.ru/hameleon.kuhni
             </a>
-            <a href="tel:+79228294143" class="btn btn--outline-light btn--lg btn--full" id="callBtnLink">
+            <a href="tel:+79228294143" class="btn btn--ghost-light btn--lg btn--full" id="callBtnLink">
               Позвонить в салон
             </a>
           </div>
@@ -522,52 +532,47 @@
     </section>
   </main>
 
-  <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer__inner">
-      <div class="footer__brand">
+      <div class="footer__copy">
         <strong>ХАМЕЛЕОН · Кухни на заказ в Оренбурге</strong>
-        <span>ТЦ «Большой мебельный базар», вход № 3, место № 15 · Ежедневно 10:00–20:00 · ИП Полищук А. В.</span>
+        <span>ТЦ «Большой мебельный базар», вход № 3, место 15 · Ежедневно 10:00–20:00 · ИП Полищук А. В. (ИНН 561100000840)</span>
       </div>
-      <div class="footer__links">
+      <div class="footer__nav">
         <a href="https://vk.ru/hameleon.kuhni" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
         <a href="#portfolio">Проекты</a>
         <a href="#calculator">Калькулятор</a>
-        <button type="button" class="admin-btn" id="openAdminBtn" title="Изменить цены за погонный метр и телефон (ПИН 5656)">
+        <button type="button" class="admin-chip" id="openAdminBtn" title="Изменить цены за погонный метр и телефон (ПИН 5656)">
           ⚙ Управление ценами
         </button>
       </div>
     </div>
   </footer>
 
-  <!-- MOBILE STICKY BAR -->
+  <!-- Mobile Bottom Bar -->
   <div class="mobile-bar" role="region" aria-label="Быстрые действия">
-    <a href="#calculator" class="btn btn--primary">Рассчитать кухню</a>
-    <a href="https://vk.ru/hameleon.kuhni" target="_blank" rel="noopener noreferrer" class="btn btn--vk">Написать в ВК</a>
+    <a href="#calculator" class="btn btn--accent">Рассчитать цену</a>
+    <a href="https://vk.ru/hameleon.kuhni" target="_blank" rel="noopener noreferrer" class="btn btn--dark">Написать в ВК</a>
   </div>
 
-  <!-- LEAD CONFIRMATION MODAL -->
+  <!-- Lead Modal -->
   <div class="modal" id="leadModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="leadModalTitle">
     <div class="modal__backdrop" data-close-modal></div>
     <div class="modal__box">
       <button type="button" class="modal__close" data-close-modal aria-label="Закрыть">×</button>
-      <div class="modal__badge">✓</div>
-      <h3 id="leadModalTitle">Расчёт готов к отправке!</h3>
-      <p class="modal__sub">Вот в таком готовом виде заявка с размерами, материалами и фото приходит вам в ВК или Telegram:</p>
-      <pre class="lead-preview" id="leadPreviewText"></pre>
-      <div class="modal__actions">
-        <a href="https://vk.ru/hameleon.kuhni" target="_blank" rel="noopener noreferrer" class="btn btn--vk btn--full">
-          Открыть группу ВК «Хамелеон»
-        </a>
-        <button type="button" class="btn btn--outline btn--full" id="copyLeadBtn">
-          Скопировать текст заявки
-        </button>
+      <div class="modal__ok">✓</div>
+      <h3 id="leadModalTitle">Заявка собрана!</h3>
+      <p class="modal__sub">В таком структурированном виде заявка с размерами, материалами и фото приходит в ВК или Telegram:</p>
+      <pre class="lead-pre" id="leadPreviewText"></pre>
+      <div class="modal__btns">
+        <a href="https://vk.ru/hameleon.kuhni" target="_blank" rel="noopener noreferrer" class="btn btn--vk btn--full">Открыть группу ВК «Хамелеон»</a>
+        <button type="button" class="btn btn--soft btn--full" id="copyLeadBtn">Скопировать текст заявки</button>
       </div>
-      <p class="modal__hint">При запуске сайта подключим автоматическую отправку заявок с фото прямо в ваш Telegram.</p>
+      <p class="modal__hint">При запуске сайта подключим автоматическую отправку заявок с фото прямо в Telegram.</p>
     </div>
   </div>
 
-  <!-- OWNER MOBILE PRICE EDITOR (PIN 5656) -->
+  <!-- Owner Price Editor Modal (PIN 5656) -->
   <div class="modal" id="adminModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
     <div class="modal__backdrop" data-close-admin></div>
     <div class="modal__box modal__box--wide">
@@ -575,45 +580,27 @@
       <h3 id="adminModalTitle">Управление ценами с телефона</h3>
 
       <div id="adminPinView">
-        <p class="modal__sub">Демо-режим владельца: меняйте базовую стоимость за погонный метр и номер телефона прямо с телефона. Тестовый ПИН: <strong>5656</strong></p>
+        <p class="modal__sub">Меняйте стоимость за погонный метр и телефон прямо со смартфона без программиста. Тестовый ПИН: <strong>5656</strong></p>
         <div class="pin-row">
           <input type="password" inputmode="numeric" maxlength="4" id="adminPinInput" placeholder="ПИН (5656)" />
-          <button type="button" class="btn btn--primary" id="adminPinSubmit">Войти</button>
+          <button type="button" class="btn btn--accent" id="adminPinSubmit">Войти</button>
         </div>
         <div class="form-error" id="adminPinError" hidden>Неверный ПИН. Для демо введите 5656.</div>
       </div>
 
       <div id="adminEditorView" hidden>
-        <p class="modal__sub">Цены за 1 погонный метр сразу обновятся в калькуляторе (сохраняются в браузере).</p>
+        <p class="modal__sub">Обновлённые цены сразу пересчитываются в калькуляторе.</p>
         <div class="admin-grid">
-          <div class="field field--light">
-            <label for="editPhone">Телефон салона</label>
-            <input type="text" id="editPhone" />
-          </div>
-          <div class="field field--light">
-            <label for="editLdsp">ЛДСП Egger (₽ / п.м.)</label>
-            <input type="number" id="editLdsp" step="1000" />
-          </div>
-          <div class="field field--light">
-            <label for="editFilm">МДФ плёнка (₽ / п.м.)</label>
-            <input type="number" id="editFilm" step="1000" />
-          </div>
-          <div class="field field--light">
-            <label for="editAgt">AGT софт-тач (₽ / п.м.)</label>
-            <input type="number" id="editAgt" step="1000" />
-          </div>
-          <div class="field field--light">
-            <label for="editHpl">Пластик HPL (₽ / п.м.)</label>
-            <input type="number" id="editHpl" step="1000" />
-          </div>
-          <div class="field field--light">
-            <label for="editEnamel">МДФ эмаль (₽ / п.м.)</label>
-            <input type="number" id="editEnamel" step="1000" />
-          </div>
+          <div class="t-field t-field--light"><label for="editPhone">Телефон салона</label><input type="text" id="editPhone" /></div>
+          <div class="t-field t-field--light"><label for="editLdsp">EGGER (₽ / п.м.)</label><input type="number" id="editLdsp" step="1000" /></div>
+          <div class="t-field t-field--light"><label for="editFilm">МДФ плёнка (₽ / п.м.)</label><input type="number" id="editFilm" step="1000" /></div>
+          <div class="t-field t-field--light"><label for="editAgt">AGT софт-тач (₽ / п.м.)</label><input type="number" id="editAgt" step="1000" /></div>
+          <div class="t-field t-field--light"><label for="editHpl">Пластик HPL (₽ / п.м.)</label><input type="number" id="editHpl" step="1000" /></div>
+          <div class="t-field t-field--light"><label for="editEnamel">МДФ эмаль (₽ / п.м.)</label><input type="number" id="editEnamel" step="1000" /></div>
         </div>
-        <div class="modal__actions modal__actions--row">
-          <button type="button" class="btn btn--primary" id="saveAdminBtn">Сохранить</button>
-          <button type="button" class="btn btn--outline" id="resetAdminBtn">Сбросить</button>
+        <div class="modal__btns modal__btns--row">
+          <button type="button" class="btn btn--accent" id="saveAdminBtn">Сохранить</button>
+          <button type="button" class="btn btn--soft" id="resetAdminBtn">Сбросить</button>
         </div>
       </div>
     </div>
